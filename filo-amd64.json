@@ -1,9 +1,9 @@
 {
- "Versione": "0.8.5",
+ "Versione": "0.8.6",
  "Arch": "amd64",
- "File": "filo-0.8.5-amd64.img",
+ "File": "filo-0.8.6-amd64.img",
  "Parti": 3,
- "Sha256": "af9bb161ccd5628da7ab5e48c5453a35eb743b7c6395e2acfca68342b308af49",
- "Note": "Le app si aprono dal pulsante in basso a destra e scrivere a Olimpia non cambia più lo schermo. All'accensione la barra è subito al suo posto. Minecraft: la pagina di accesso non resta più grigia.",
+ "Sha256": "881dd40bcb07b3fd4bce2c3ca15e8fb14c58166098377e0723b846547b82a866",
+ "Note": "Desktop: si cambia con due dita sulla barra in basso, o con Alt e due dita ovunque. Nuovo campo per scrivere a Olimpia e nuove icone, illuminati dall'eclissi. Solo aspetto scuro.",
  "Byte": 258351104
 }
