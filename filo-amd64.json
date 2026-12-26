@@ -1,0 +1,9 @@
+{
+ "Versione": "0.8.5",
+ "Arch": "amd64",
+ "File": "filo-0.8.5-amd64.img",
+ "Parti": 3,
+ "Sha256": "af9bb161ccd5628da7ab5e48c5453a35eb743b7c6395e2acfca68342b308af49",
+ "Note": "Le app si aprono dal pulsante in basso a destra e scrivere a Olimpia non cambia più lo schermo. All'accensione la barra è subito al suo posto. Minecraft: la pagina di accesso non resta più grigia.",
+ "Byte": 258351104
+}
