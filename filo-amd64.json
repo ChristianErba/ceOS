@@ -1,9 +1,9 @@
 {
- "Versione": "0.9.0",
+ "Versione": "0.9.1",
  "Arch": "amd64",
- "File": "filo-0.9.0-amd64.img",
+ "File": "filo-0.9.1-amd64.img",
  "Parti": 3,
- "Sha256": "7bfa04070ddf5ade5f56a7117907bf6d6214a5c6f24f0b55f7e37392f05bc474",
- "Note": "Note tutta nuova: home, quaderni, cose da fare e diario. Tela, per foto e disegni a livelli, apre anche i file Photoshop. Se un'app non esiste per ceOS, Olimpia installa quella del suo sito.",
- "Byte": 261771264
+ "Sha256": "34e5180082fb5ce487893efdde23bf2e6c78030186134707f730b7a784548466",
+ "Note": "Attività, per vedere e chiudere ciò che è aperto. Dischi, per creare, ridimensionare, formattare ed eliminare partizioni. Dispositivi, con hardware e registro. Chiavette e altri dischi in File.",
+ "Byte": 264265728
 }
