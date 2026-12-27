@@ -1,9 +1,9 @@
 {
- "Versione": "0.9.1",
+ "Versione": "0.9.2",
  "Arch": "arm64",
- "File": "filo-0.9.1-arm64.img",
+ "File": "filo-0.9.2-arm64.img",
  "Parti": 3,
- "Sha256": "9e63bf76c5656cd96f6740b080b4c1395d632fe4d34c311eb241aa628b5f899b",
- "Note": "Attività, per vedere e chiudere ciò che è aperto. Dischi, per creare, ridimensionare, formattare ed eliminare partizioni. Dispositivi, con hardware e registro. Chiavette e altri dischi in File.",
- "Byte": 219394048
+ "Sha256": "c22360d6b725aaff4a79701eb37da849d828e59b15cdac86dcc72ea49b5874bc",
+ "Note": "I giochi 3D come Minecraft si aprono, e il mouse gira la visuale. Se a un programma manca qualcosa, ceOS lo installa da solo e lo riapre.",
+ "Byte": 219443200
 }
