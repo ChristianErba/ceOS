@@ -1,9 +1,9 @@
 {
- "Versione": "0.9.2",
+ "Versione": "0.10.0",
  "Arch": "arm64",
- "File": "filo-0.9.2-arm64.img",
+ "File": "filo-0.10.0-arm64.img",
  "Parti": 3,
- "Sha256": "c22360d6b725aaff4a79701eb37da849d828e59b15cdac86dcc72ea49b5874bc",
- "Note": "I giochi 3D come Minecraft si aprono, e il mouse gira la visuale. Se a un programma manca qualcosa, ceOS lo installa da solo e lo riapre.",
- "Byte": 219443200
+ "Sha256": "254335434c7ed6d64db603ee7735f6dbda8a30f644d48410189c92180d0c40ed",
+ "Note": "La scheda grafica ora lavora davvero: disegna il desktop, i giochi, i video e le pagine web. Su PC valgono Intel, AMD e NVIDIA; se una scheda non va, ceOS torna da solo al processore.",
+ "Byte": 219566080
 }
