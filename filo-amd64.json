@@ -1,9 +1,9 @@
 {
- "Versione": "0.8.6",
+ "Versione": "0.8.7",
  "Arch": "amd64",
- "File": "filo-0.8.6-amd64.img",
+ "File": "filo-0.8.7-amd64.img",
  "Parti": 3,
- "Sha256": "881dd40bcb07b3fd4bce2c3ca15e8fb14c58166098377e0723b846547b82a866",
- "Note": "Desktop: si cambia con due dita sulla barra in basso, o con Alt e due dita ovunque. Nuovo campo per scrivere a Olimpia e nuove icone, illuminati dall'eclissi. Solo aspetto scuro.",
- "Byte": 258351104
+ "Sha256": "aca833ef24d20f05d2c4006cebf056be053e8c5b1c22d1bedca37e4cbc5320e4",
+ "Note": "Icone nuove a poligoni: modelli 3D per le app di sistema, e i loghi delle altre app incastonati nella stessa pietra, riconoscibili. Anche cartelle e documenti.",
+ "Byte": 260427776
 }
