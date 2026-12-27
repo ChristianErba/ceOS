@@ -1,9 +1,9 @@
 {
- "Versione": "0.8.7",
+ "Versione": "0.9.0",
  "Arch": "arm64",
- "File": "filo-0.8.7-arm64.img",
+ "File": "filo-0.9.0-arm64.img",
  "Parti": 3,
- "Sha256": "bc9be92918a45af95f49cabd8ea2d2a93c471a2cb989e422a9c14be91e8fd9ca",
- "Note": "Icone nuove a poligoni: modelli 3D per le app di sistema, e i loghi delle altre app incastonati nella stessa pietra, riconoscibili. Anche cartelle e documenti.",
- "Byte": 215621632
+ "Sha256": "db08b0145721c528b9943117f7349507576b5d01eca24b5a7dcb00e6f0df9c1f",
+ "Note": "Note tutta nuova: home, quaderni, cose da fare e diario. Tela, per foto e disegni a livelli, apre anche i file Photoshop. Se un'app non esiste per ceOS, Olimpia installa quella del suo sito.",
+ "Byte": 216944640
 }
