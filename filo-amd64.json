@@ -1,9 +1,9 @@
 {
- "Versione": "0.11.0",
+ "Versione": "0.11.1",
  "Arch": "amd64",
- "File": "filo-0.11.0-amd64.img",
+ "File": "filo-0.11.1-amd64.img",
  "Parti": 4,
- "Sha256": "cfc80ea7ce6bf8180253af6f8bfb6cd555882ba91c6d9beb531bc82b339626b2",
- "Note": "Primo avvio con lingua, nome e PIN. Cinque lingue. Tutto si cambia in Impostazioni.",
- "Byte": 271798272
+ "Sha256": "bfbf553bd1f88176a9ab1aaab10bea2b49831e537fa32e65ad9096c18192d549",
+ "Note": "Tela: apri più foto insieme, sostituisci l'originale o salva una copia, una per una o tutte, ed elimina le foto.",
+ "Byte": 271818752
 }
