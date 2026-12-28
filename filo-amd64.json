@@ -1,9 +1,9 @@
 {
- "Versione": "0.13.0",
+ "Versione": "0.14.0",
  "Arch": "amd64",
- "File": "filo-0.13.0-amd64.img",
+ "File": "filo-0.14.0-amd64.img",
  "Parti": 5,
- "Sha256": "10cd6735aa911f51ec1c2759769a3283b4c5b3f45644b7b2446e3cc720b4fa57",
- "Note": "Bluetooth: mouse, tastiere, controller e internet dal telefono. Si comanda dal simbolo in alto, da Impostazioni o chiedendolo a Olimpia.",
- "Byte": 362807296
+ "Sha256": "e5e00fa568b509b061c7bddbfdf4ac43f88a86b6ff4081c3c31220548570bea8",
+ "Note": "Olimpia online gratis: basta incollare una chiave di NVIDIA. I modelli installati si possono eliminare. Tre dita su o giù cambiano desktop.",
+ "Byte": 362840064
 }
