@@ -1,9 +1,9 @@
 {
- "Versione": "0.12.0",
+ "Versione": "0.13.0",
  "Arch": "amd64",
- "File": "filo-0.12.0-amd64.img",
- "Parti": 4,
- "Sha256": "29facc774184a650bf47cf400d6fe741c3e6633d45d359b69da4abca900ec441",
- "Note": "Wi-Fi: reti vicine, password, accesso degli alberghi. ceOS si installa sul disco del computer, accanto agli altri sistemi o da solo.",
- "Byte": 339099648
+ "File": "filo-0.13.0-amd64.img",
+ "Parti": 5,
+ "Sha256": "10cd6735aa911f51ec1c2759769a3283b4c5b3f45644b7b2446e3cc720b4fa57",
+ "Note": "Bluetooth: mouse, tastiere, controller e internet dal telefono. Si comanda dal simbolo in alto, da Impostazioni o chiedendolo a Olimpia.",
+ "Byte": 362807296
 }
