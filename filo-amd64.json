@@ -1,9 +1,9 @@
 {
- "Versione": "0.11.1",
+ "Versione": "0.12.0",
  "Arch": "amd64",
- "File": "filo-0.11.1-amd64.img",
+ "File": "filo-0.12.0-amd64.img",
  "Parti": 4,
- "Sha256": "bfbf553bd1f88176a9ab1aaab10bea2b49831e537fa32e65ad9096c18192d549",
- "Note": "Tela: apri più foto insieme, sostituisci l'originale o salva una copia, una per una o tutte, ed elimina le foto.",
- "Byte": 271818752
+ "Sha256": "29facc774184a650bf47cf400d6fe741c3e6633d45d359b69da4abca900ec441",
+ "Note": "Wi-Fi: reti vicine, password, accesso degli alberghi. ceOS si installa sul disco del computer, accanto agli altri sistemi o da solo.",
+ "Byte": 339099648
 }
