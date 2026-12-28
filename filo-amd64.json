@@ -1,9 +1,9 @@
 {
- "Versione": "0.10.0",
+ "Versione": "0.11.0",
  "Arch": "amd64",
- "File": "filo-0.10.0-amd64.img",
+ "File": "filo-0.11.0-amd64.img",
  "Parti": 4,
- "Sha256": "1649fba7a5f55274392649be58a8754dc2536c3d7d31ede87f5d8ead56d0ceae",
- "Note": "La scheda grafica ora lavora davvero: disegna il desktop, i giochi, i video e le pagine web. Su PC valgono Intel, AMD e NVIDIA; se una scheda non va, ceOS torna da solo al processore.",
- "Byte": 270942208
+ "Sha256": "cfc80ea7ce6bf8180253af6f8bfb6cd555882ba91c6d9beb531bc82b339626b2",
+ "Note": "Primo avvio con lingua, nome e PIN. Cinque lingue. Tutto si cambia in Impostazioni.",
+ "Byte": 271798272
 }
