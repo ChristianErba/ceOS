@@ -1,9 +1,9 @@
 {
- "Versione": "0.14.0",
+ "Versione": "0.15.0",
  "Arch": "arm64",
- "File": "filo-0.14.0-arm64.img",
+ "File": "filo-0.15.0-arm64.img",
  "Parti": 3,
- "Sha256": "6aa4641e69354e20731433c9f749d09e66f683bb1a2e63fcb6b42195eee54835",
- "Note": "Olimpia online gratis: basta incollare una chiave di NVIDIA. I modelli installati si possono eliminare. Tre dita su o giù cambiano desktop.",
- "Byte": 220573696
+ "Sha256": "10a1183bc8df3bcd5a935564edf418c612b0642aaeeca3d9d8d2181fbfa79bc4",
+ "Note": "Il browser apre molto di più: video MP4, HEVC, AV1 e in diretta, immagini AVIF, WebGL e 3D anche senza scheda grafica, scritture di tutto il mondo. Video a schermo intero e a ripetizione corretti.",
+ "Byte": 256352256
 }
