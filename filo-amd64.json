@@ -1,9 +1,9 @@
 {
- "Versione": "0.15.0",
+ "Versione": "1.0.0",
  "Arch": "amd64",
- "File": "filo-0.15.0-amd64.img",
+ "File": "filo-1.0.0-amd64.img",
  "Parti": 5,
- "Sha256": "1bcd58657520277d15c8fc6e9ae7f55a522f2bc43d9f21a291cf8787d7d19753",
- "Note": "Il browser apre molto di più: video MP4, HEVC, AV1 e in diretta, immagini AVIF, WebGL e 3D anche senza scheda grafica, scritture di tutto il mondo. Video a schermo intero e a ripetizione corretti.",
- "Byte": 400584704
+ "Sha256": "a649c9fbb99f755fa2acda438cea944b8dddb6a84cd19b736dbe1bf7d2d81916",
+ "Note": "Audio in tutto il sistema con casse, cuffie e Bluetooth, batteria in alto, luminosità dello schermo, videochiamate e film protetti che si aprono da soli in Chrome.",
+ "Byte": 448933888
 }
