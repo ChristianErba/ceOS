@@ -1,9 +1,9 @@
 {
- "Versione": "1.1.0",
+ "Versione": "1.1.1",
  "Arch": "amd64",
- "File": "filo-1.1.0-amd64.img",
+ "File": "filo-1.1.1-amd64.img",
  "Parti": 7,
- "Sha256": "1570ae2f3cabc7d46d2f3ee6f0b69904b5c4a89f3d98168f2b3b8a1f2bf492e8",
- "Note": "Netflix, Prime Video, Disney+ e le videochiamate si aprono dentro il browser di ceOS, nelle stesse schede: niente più finestra di Chrome a parte.",
- "Byte": 560222208
+ "Sha256": "89812e38bbb24606cd413ab5fe269a23b0bb5c905f028b61dc3040c04f69bf9f",
+ "Note": "Porta il puntatore sul bordo in basso: esce il dock, con le tue app, quelle aperte e il pulsante per vederle tutte.",
+ "Byte": 560230400
 }
