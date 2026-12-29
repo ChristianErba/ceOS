@@ -1,9 +1,9 @@
 {
- "Versione": "1.0.0",
+ "Versione": "1.1.0",
  "Arch": "arm64",
- "File": "filo-1.0.0-arm64.img",
- "Parti": 4,
- "Sha256": "6cd34856be31af676504e193c74293cf96439233b202424c97c4fe4a8f688904",
- "Note": "Audio in tutto il sistema con casse, cuffie e Bluetooth, batteria in alto, luminosità dello schermo, videochiamate e film protetti che si aprono da soli in Chrome.",
- "Byte": 279289856
+ "File": "filo-1.1.0-arm64.img",
+ "Parti": 5,
+ "Sha256": "261b35d2074ac82a9fe90504f5af33af5237c5d29e43f881f9c2b93e82289ea9",
+ "Note": "Netflix, Prime Video, Disney+ e le videochiamate si aprono dentro il browser di ceOS, nelle stesse schede: niente più finestra di Chrome a parte.",
+ "Byte": 390619136
 }
