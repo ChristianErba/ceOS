@@ -1,9 +1,9 @@
 {
- "Versione": "1.1.1",
+ "Versione": "1.2.0",
  "Arch": "arm64",
- "File": "filo-1.1.1-arm64.img",
+ "File": "filo-1.2.0-arm64.img",
  "Parti": 5,
- "Sha256": "bb92e09e3a81ea794fb63428a1eeae4e93500b32ebf284475dbfe18add7c2dfa",
- "Note": "Porta il puntatore sul bordo in basso: esce il dock, con le tue app, quelle aperte e il pulsante per vederle tutte.",
- "Byte": 390623232
+ "Sha256": "616d21219b8078959276dedd1149ada007ad74cf75fb8ecb75929602b16a49ab",
+ "Note": "Gesti più pronti e zoom con due dita, Impostazioni riordinate con tante scelte nuove, e la percentuale della batteria si vede solo se la vuoi.",
+ "Byte": 390664192
 }
