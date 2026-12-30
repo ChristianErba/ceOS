@@ -1,9 +1,9 @@
 {
- "Versione": "1.6.0",
+ "Versione": "1.7.0",
  "Arch": "arm64",
- "File": "filo-1.6.0-arm64.img",
+ "File": "filo-1.7.0-arm64.img",
  "Parti": 5,
- "Sha256": "7c9b7c14c43d7a54cc97b2cdae052320bfc8511a15c527903a8f5cfaacfaa583",
- "Note": "La barra in alto compare solo sul bordo e non copre più i pulsanti. Il browser ricorda gli accessi, le password e gli account Google.",
- "Byte": 392654848
+ "Sha256": "079e881ec1d6b34eca5ce92e5f6a14cdc606bcfda2be0cf65b19d0aa7bb5f4b7",
+ "Note": "Nuovo tema Colorato: ogni app ha il suo colore. Lo trovi in Impostazioni, Aspetto.",
+ "Byte": 394207232
 }
