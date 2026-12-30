@@ -1,9 +1,9 @@
 {
- "Versione": "1.2.0",
+ "Versione": "1.3.0",
  "Arch": "arm64",
- "File": "filo-1.2.0-arm64.img",
+ "File": "filo-1.3.0-arm64.img",
  "Parti": 5,
- "Sha256": "616d21219b8078959276dedd1149ada007ad74cf75fb8ecb75929602b16a49ab",
- "Note": "Gesti più pronti e zoom con due dita, Impostazioni riordinate con tante scelte nuove, e la percentuale della batteria si vede solo se la vuoi.",
- "Byte": 390664192
+ "Sha256": "c1480cad48f4683ef37efe750670a683d2b0d517d01b20538e42033f4731adeb",
+ "Note": "Pulsanti, cursori e caricamenti ridisegnati, e gli archivi si estraggono mostrando a che punto sono.",
+ "Byte": 390676480
 }
