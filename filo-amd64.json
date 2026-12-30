@@ -1,9 +1,9 @@
 {
- "Versione": "1.4.0",
+ "Versione": "1.5.0",
  "Arch": "amd64",
- "File": "filo-1.4.0-amd64.img",
+ "File": "filo-1.5.0-amd64.img",
  "Parti": 7,
- "Sha256": "2be20f7a2150d45d852a97c9883b90e15b1899c282466ce9d952068124c1c0c0",
- "Note": "Animazioni rifatte: finestre, desktop, dock, menu e app si muovono in modo naturale e seguono le dita. Tela si chiama così in tutte le lingue.",
- "Byte": 560312320
+ "Sha256": "c0a7ecbd729b10cfbb0bf25e3c361cbd230128597e9b95050f7addddb1d07105",
+ "Note": "La finestra Apri è come File. Le macchine fotografiche si collegano col cavo. App sempre a schermo intero, con ora e batteria in alto. Dock e pulsanti della grandezza che vuoi.",
+ "Byte": 561967104
 }
