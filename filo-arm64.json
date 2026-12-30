@@ -1,9 +1,9 @@
 {
- "Versione": "1.3.0",
+ "Versione": "1.4.0",
  "Arch": "arm64",
- "File": "filo-1.3.0-arm64.img",
+ "File": "filo-1.4.0-arm64.img",
  "Parti": 5,
- "Sha256": "c1480cad48f4683ef37efe750670a683d2b0d517d01b20538e42033f4731adeb",
- "Note": "Pulsanti, cursori e caricamenti ridisegnati, e gli archivi si estraggono mostrando a che punto sono.",
- "Byte": 390676480
+ "Sha256": "cb3e5c28be38243f7daa116b129a1d08289a580855fb52ec8baea880f5f915b7",
+ "Note": "Animazioni rifatte: finestre, desktop, dock, menu e app si muovono in modo naturale e seguono le dita. Tela si chiama così in tutte le lingue.",
+ "Byte": 390696960
 }
