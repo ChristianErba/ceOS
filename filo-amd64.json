@@ -1,9 +1,9 @@
 {
- "Versione": "1.5.0",
+ "Versione": "1.6.0",
  "Arch": "amd64",
- "File": "filo-1.5.0-amd64.img",
+ "File": "filo-1.6.0-amd64.img",
  "Parti": 7,
- "Sha256": "c0a7ecbd729b10cfbb0bf25e3c361cbd230128597e9b95050f7addddb1d07105",
- "Note": "La finestra Apri è come File. Le macchine fotografiche si collegano col cavo. App sempre a schermo intero, con ora e batteria in alto. Dock e pulsanti della grandezza che vuoi.",
- "Byte": 561967104
+ "Sha256": "055877f8d1e94da64a505fd8e32a761010d6f2327536faf627d499ca0fcfd101",
+ "Note": "La barra in alto compare solo sul bordo e non copre più i pulsanti. Il browser ricorda gli accessi, le password e gli account Google.",
+ "Byte": 562008064
 }
