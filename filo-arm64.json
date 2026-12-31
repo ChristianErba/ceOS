@@ -1,9 +1,9 @@
 {
- "Versione": "1.8.0",
+ "Versione": "1.9.0",
  "Arch": "arm64",
- "File": "filo-1.8.0-arm64.img",
+ "File": "filo-1.9.0-arm64.img",
  "Parti": 5,
- "Sha256": "9199f3c4e6b8aaa80f702eff00990c9a945367f339819b607a877915d66036fb",
- "Note": "Icone nitide a ogni grandezza, notifiche nuove, un nuovo font, e il logo ceOS quando si accende. Gli aggiornamenti ora chiedono prima di riavviare.",
- "Byte": 397279232
+ "Sha256": "6a8ec02fdd314794a17365bc9290e0ec248a8b72e51f42cf67b2a39cd729f27a",
+ "Note": "Icone nuove: via lo sfondo dietro, ogni app si riconosce dalla sua forma, in tutti i temi.",
+ "Byte": 395980800
 }
