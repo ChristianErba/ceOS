@@ -1,9 +1,9 @@
 {
- "Versione": "1.9.0",
+ "Versione": "2.0.0",
  "Arch": "amd64",
- "File": "filo-1.9.0-amd64.img",
+ "File": "filo-2.0.0-amd64.img",
  "Parti": 7,
- "Sha256": "e25155d480368ba92389da4787aa7289cea7daae0e00238928970ed3e130d14b",
- "Note": "Icone nuove: via lo sfondo dietro, ogni app si riconosce dalla sua forma, in tutti i temi.",
- "Byte": 565383168
+ "Sha256": "a922fa5da14c370b8c29f8a5dd73c4166e69a7d8b9cb9baf97827d9b8bd4ef5c",
+ "Note": "Browser nuovo, con Olimpia nella pagina e il blocco della pubblicità. Grandezza del testo regolabile.",
+ "Byte": 565907456
 }
