@@ -1,9 +1,9 @@
 {
- "Versione": "1.7.0",
+ "Versione": "1.8.0",
  "Arch": "arm64",
- "File": "filo-1.7.0-arm64.img",
+ "File": "filo-1.8.0-arm64.img",
  "Parti": 5,
- "Sha256": "079e881ec1d6b34eca5ce92e5f6a14cdc606bcfda2be0cf65b19d0aa7bb5f4b7",
- "Note": "Nuovo tema Colorato: ogni app ha il suo colore. Lo trovi in Impostazioni, Aspetto.",
- "Byte": 394207232
+ "Sha256": "9199f3c4e6b8aaa80f702eff00990c9a945367f339819b607a877915d66036fb",
+ "Note": "Icone nitide a ogni grandezza, notifiche nuove, un nuovo font, e il logo ceOS quando si accende. Gli aggiornamenti ora chiedono prima di riavviare.",
+ "Byte": 397279232
 }
