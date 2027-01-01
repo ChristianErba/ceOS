@@ -1,9 +1,9 @@
 {
- "Versione": "2.0.0",
+ "Versione": "2.1.0",
  "Arch": "amd64",
- "File": "filo-2.0.0-amd64.img",
+ "File": "filo-2.1.0-amd64.img",
  "Parti": 7,
- "Sha256": "a922fa5da14c370b8c29f8a5dd73c4166e69a7d8b9cb9baf97827d9b8bd4ef5c",
- "Note": "Browser nuovo, con Olimpia nella pagina e il blocco della pubblicità. Grandezza del testo regolabile.",
- "Byte": 565907456
+ "Sha256": "97c5731156e87fd5baefe51fde65b7a2898318dfd25a978f4c061d6b0e5aedbe",
+ "Note": "Olimpia in Tela: descrivi la modifica e la fa lei. Puntatori nuovi, nitidezza fra le regolazioni, browser più semplice.",
+ "Byte": 566104064
 }
