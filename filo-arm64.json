@@ -1,9 +1,9 @@
 {
- "Versione": "2.1.0",
+ "Versione": "2.2.0",
  "Arch": "arm64",
- "File": "filo-2.1.0-arm64.img",
+ "File": "filo-2.2.0-arm64.img",
  "Parti": 5,
- "Sha256": "d8b4a61905ffcdd0afcd1365e0f45a812cb8882652d3458e5e8d88bb47d29b7b",
- "Note": "Olimpia in Tela: descrivi la modifica e la fa lei. Puntatori nuovi, nitidezza fra le regolazioni, browser più semplice.",
- "Byte": 396693504
+ "Sha256": "0cb8bca8144adaa2db7605573f9ac1d8aa90cefeabd2b22e263c9fd93d4b895e",
+ "Note": "Olimpia in Tela ricorda cosa le hai chiesto: torna indietro, rifà e corregge. Ed è molto più veloce.",
+ "Byte": 396718080
 }
