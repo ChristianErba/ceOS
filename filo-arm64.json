@@ -1,9 +1,9 @@
 {
- "Versione": "2.4.0",
+ "Versione": "2.5.0",
  "Arch": "arm64",
- "File": "filo-2.4.0-arm64.img",
+ "File": "filo-2.5.0-arm64.img",
  "Parti": 5,
- "Sha256": "34ee08641781ba126442dac469d764731f2d871fe2401d2234614ca58dc8568c",
- "Note": "Browser: preferiti e siti recenti nella nuova scheda.",
- "Byte": 396722176
+ "Sha256": "06ac45b4786dae1981c1b58523915a18aece11af076f451208110eee85b7ced5",
+ "Note": "La prima configurazione cerca gli aggiornamenti e li fa da sola, se vuoi.",
+ "Byte": 396701696
 }
