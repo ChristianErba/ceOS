@@ -1,9 +1,9 @@
 {
- "Versione": "2.2.0",
+ "Versione": "2.3.0",
  "Arch": "arm64",
- "File": "filo-2.2.0-arm64.img",
+ "File": "filo-2.3.0-arm64.img",
  "Parti": 5,
- "Sha256": "0cb8bca8144adaa2db7605573f9ac1d8aa90cefeabd2b22e263c9fd93d4b895e",
- "Note": "Olimpia in Tela ricorda cosa le hai chiesto: torna indietro, rifà e corregge. Ed è molto più veloce.",
+ "Sha256": "024d0cddbe71e9be6a7ca7b49d81e4aa1ec217b24742c4a8bf69fbc9777abc5a",
+ "Note": "Browser: campo di ricerca tutto nuovo, sopra la pagina, e risultati scuri senza pubblicità.",
  "Byte": 396718080
 }
