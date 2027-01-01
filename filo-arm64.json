@@ -1,9 +1,9 @@
 {
- "Versione": "2.3.0",
+ "Versione": "2.4.0",
  "Arch": "arm64",
- "File": "filo-2.3.0-arm64.img",
+ "File": "filo-2.4.0-arm64.img",
  "Parti": 5,
- "Sha256": "024d0cddbe71e9be6a7ca7b49d81e4aa1ec217b24742c4a8bf69fbc9777abc5a",
- "Note": "Browser: campo di ricerca tutto nuovo, sopra la pagina, e risultati scuri senza pubblicità.",
- "Byte": 396718080
+ "Sha256": "34ee08641781ba126442dac469d764731f2d871fe2401d2234614ca58dc8568c",
+ "Note": "Browser: preferiti e siti recenti nella nuova scheda.",
+ "Byte": 396722176
 }
